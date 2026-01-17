@@ -1,0 +1,82 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ML Models (large files)
+ml_models/*.pth
+ml_models/*.pt
+ml_models/*.h5
+ml_models/*.pkl
+
+# Datasets (large files)
+hackathon_dataset/
+synthetic_dataset/
+test_data/
+
+# Data and Cache
+data/cache/
+data/patches/
+*.csv
+*.json
+!requirements.txt
+!package.json
+
+# Logs
+logs/
+*.log
+
+# Static files
+static/proof_images/
+static/*.jpg
+static/*.png
+static/*.jpeg
+
+# Environment variables
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+
+# Training outputs
+ml_models/training_curves.png
+ml_models/training_history.json
+
+# Keep directory structure
+!.gitkeep
